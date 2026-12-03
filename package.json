@@ -2,17 +2,17 @@
   "name": "opencode-scheduled",
   "version": "0.1.0",
   "type": "module",
-  "description": "Scheduled tasks for OpenCode Desktop: cron and interval jobs with per-task chats, model selection, and manual runs.",
+  "description": "Automations for OpenCode Desktop: cron and interval jobs with per-task chats, model selection, and manual runs.",
   "license": "MIT",
   "author": "chucky747",
   "repository": {
     "type": "git",
-    "url": "https://github.com/chucky747/opencode-scheduled.git"
+    "url": "https://github.com/jtmb/opencode-scheduled.git"
   },
   "bugs": {
-    "url": "https://github.com/chucky747/opencode-scheduled/issues"
+    "url": "https://github.com/jtmb/opencode-scheduled/issues"
   },
-  "homepage": "https://github.com/chucky747/opencode-scheduled#readme",
+  "homepage": "https://github.com/jtmb/opencode-scheduled#readme",
   "keywords": [
     "opencode",
     "opencode-plugin",
@@ -31,13 +31,14 @@
     "./rpc": "./src/rpc.ts"
   },
   "dependencies": {
-    "@opencode/client": "2.3.2",
-    "@opencode/plugin": "2.3.2",
+    "@opencode/client": "2.4.3",
+    "@opencode/plugin": "2.4.3",
     "effect": "4.1.0"
   },
   "devDependencies": {
     "@types/bun": "^1.4.5",
     "@types/node": "^24.0.0",
+    "happy-dom": "21.0.4",
     "solid-js": "^1.9.17",
     "typescript": "^7.0.2",
     "vite": "^7.3.7",

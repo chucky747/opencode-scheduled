@@ -1,0 +1,72 @@
+{
+  "notes": {
+    "product-name-automations-native-clock-icon": {
+      "applied": "2026-12-02T04:32:36+00:00",
+      "note_sha256": "e5ba534d3d89f9340241adc18409927a58fc170889ea248a49c2f32fc2b61527",
+      "origin": "user-instruction",
+      "review": {
+        "basis": "user-instruction",
+        "recorded": "2026-12-02T04:32:36+00:00",
+        "reference": "Owner request 2026-12-01: rename Scheduled to Automations and use the same icon as automations in the sidebar"
+      },
+      "sources": {
+        "README.md": "4dd17906582c784de24d69b55f0151e9db697e7641c8ec9ce4e54f6220048d7d",
+        "package.json": "c56ccc3c87a6617e4ee5e0469b8d62034d3389a83d91ae9d69c31c2a4727fc0e",
+        "src/gui.tsx": "248dc133eb96a43d022cb35a5d02ae3b0a7ebbfde1a3237b6beeba14b145ba8f"
+      },
+      "updated": "2026-12-01",
+      "verified": "2026-12-01"
+    },
+    "scheduled-header-manager": {
+      "applied": "2026-11-28T18:09:36+00:00",
+      "note_sha256": "cb55b4185b065a11dd8e1a2d9057d722693991dec8bd77a0f14f902f98cd60eb",
+      "origin": "user-instruction",
+      "review": {
+        "basis": "user-instruction",
+        "recorded": "2026-11-28T18:09:36+00:00",
+        "reference": "Re-verified 2026-11-28: disambiguated the panel menu entry point against the current source"
+      },
+      "sources": {
+        "README.md": "61db7d35dee2b0270c76264ffc007392908a8a3ac00238eff504f8a8507890b5",
+        "src/gui.tsx": "347b97f45cd7b867066ca07e8d86f56c69b74beae134e468ce265914613eeff3",
+        "tests/gui_harness.test.mjs": "3e1143714d3889a18b259127474adce5e032187a49451fac36f25212c026b7df"
+      },
+      "updated": "2026-11-28",
+      "verified": "2026-11-28"
+    },
+    "scheduled-panel-scoped-default": {
+      "applied": "2026-11-28T18:12:03+00:00",
+      "note_sha256": "1e08b276b7276936ad51ecd53cdc5258fa2a983132a727eacfc50e55c884afb7",
+      "origin": "user-instruction",
+      "review": {
+        "basis": "user-instruction",
+        "recorded": "2026-11-28T18:12:03+00:00",
+        "reference": "Re-verified 2026-11-28 after the documentation sweep; README hash refreshed"
+      },
+      "sources": {
+        "README.md": "61db7d35dee2b0270c76264ffc007392908a8a3ac00238eff504f8a8507890b5",
+        "src/gui.tsx": "347b97f45cd7b867066ca07e8d86f56c69b74beae134e468ce265914613eeff3",
+        "tests/gui_harness.test.mjs": "3e1143714d3889a18b259127474adce5e032187a49451fac36f25212c026b7df"
+      },
+      "updated": "2026-11-28",
+      "verified": "2026-11-28"
+    },
+    "scheduled-spinner-only-while-running": {
+      "applied": "2026-11-28T18:01:45+00:00",
+      "note_sha256": "c6fea42541f59d710d6bb538daf0757ecbac2eb34abb427dd53e9c5764a1545c",
+      "origin": "user-instruction",
+      "review": {
+        "basis": "user-instruction",
+        "recorded": "2026-11-28T18:01:45+00:00",
+        "reference": "Re-verified 2026-11-28 against current sources; owner documentation sweep"
+      },
+      "sources": {
+        "src/gui.tsx": "347b97f45cd7b867066ca07e8d86f56c69b74beae134e468ce265914613eeff3",
+        "tests/gui_harness.test.mjs": "3e1143714d3889a18b259127474adce5e032187a49451fac36f25212c026b7df"
+      },
+      "updated": "2026-11-28",
+      "verified": "2026-11-28"
+    }
+  },
+  "version": 1
+}
